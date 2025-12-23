@@ -1,0 +1,16 @@
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\bin\Debug\net8.0-windows\THE BASIC SALARY DEDUCTOR.exe
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\bin\Debug\net8.0-windows\THE BASIC SALARY DEDUCTOR.deps.json
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\bin\Debug\net8.0-windows\THE BASIC SALARY DEDUCTOR.runtimeconfig.json
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\bin\Debug\net8.0-windows\THE BASIC SALARY DEDUCTOR.dll
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\bin\Debug\net8.0-windows\THE BASIC SALARY DEDUCTOR.pdb
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\obj\Debug\net8.0-windows\THE BASIC SALARY DEDUCTOR.vbproj.GenerateResource.cache
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\obj\Debug\net8.0-windows\THE BASIC SALARY DEDUCTOR.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\obj\Debug\net8.0-windows\THE BASIC SALARY DEDUCTOR.AssemblyInfoInputs.cache
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\obj\Debug\net8.0-windows\THE BASIC SALARY DEDUCTOR.AssemblyInfo.vb
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\obj\Debug\net8.0-windows\THE BASIC SALARY DEDUCTOR.vbproj.CoreCompileInputs.cache
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\obj\Debug\net8.0-windows\THE BASIC SALARY DEDUCTOR.dll
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\obj\Debug\net8.0-windows\refint\THE BASIC SALARY DEDUCTOR.dll
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\obj\Debug\net8.0-windows\THE BASIC SALARY DEDUCTOR.pdb
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\obj\Debug\net8.0-windows\THE BASIC SALARY DEDUCTOR.genruntimeconfig.cache
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\obj\Debug\net8.0-windows\ref\THE BASIC SALARY DEDUCTOR.dll
+C:\Users\acer\OneDrive - kh8CV\Desktop\Documents\BSIT2D\VB.NET\THE BASIC SALARY DEDUCTOR\THE BASIC SALARY DEDUCTOR\obj\Debug\net8.0-windows\THE_BASIC_SALARY_DEDUCTOR.BasicSalary.resources
